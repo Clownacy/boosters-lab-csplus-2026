@@ -36,7 +36,7 @@ Format:
 [command name, starts with <]	[number of arguments]	[parameter types, shown above]	[command name]	[command description] [1 if command ends event, 0 otherwise]	[1 if command clears textbox, 0 otherwise]	[1 if args are seperated, 0 otherwise]	[length of each parameter]
 
 NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1!
-[BL_TSC]	108
+[BL_TSC]	109
 <2MV	1	#---	2P MoVe	Move player to the other player's position. WWW0 - WWW is the number of pixels offset from the player, but default to 1 tile if left at 0. WWW1 - spawn on right side instead of left.	0	0	1	4	4	4	4
 <2PJ	1	e---	2P Jump	Jump to event W if in 2-player mode.	0	0	1	4	4	4	4
 <ACH	1	#---	ACHievement	Unlock achievement W.	0	0	1	4	4	4	4
@@ -114,6 +114,7 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <POP	0	----	POP	Pop the read position stack and return to where we were when <PSH was last called.	0	0	1	4	4	4	4
 <PRI	0	----	PRevent Interaction	Lock player controls and freeze game action.	0	0	1	4	4	4	4
 <PSH	1	e---	PuSH	Push the next read position onto a stack and jump to event W, so we can return to our current place later with <POP.	0	0	1	4	4	4	4
+<PS2	1	e---	PuSh 2	Push the next read position onto a stack and jump to event W, so we can return to our current place later with <POP. Preserves some text-box state.	0	0	1	4	4	4	4
 <PS+	2	#m--	Permit Stage +	Set teleporter slot W to event X. Selecting slot W while using the teleporter menu will jump to event X.	0	0	1	4	4	4	4
 <QUA	1	.---	QUAke	Shake the screen for W ticks.	0	0	1	4	4	4	4
 <RFW	0	----	Rapid Fire Weapon	Enable rapid firing of weapons. Normally, this only affects the Polar Star.	0	0	1	4	4	4	4
