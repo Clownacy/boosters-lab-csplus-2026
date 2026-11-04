@@ -36,7 +36,7 @@ Format:
 [command name, starts with <]	[number of arguments]	[parameter types, shown above]	[command name]	[command description] [1 if command ends event, 0 otherwise]	[1 if command clears textbox, 0 otherwise]	[1 if args are seperated, 0 otherwise]	[length of each parameter]
 
 NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1!
-[BL_TSC]	107
+[BL_TSC]	108
 <2MV	1	#---	2P MoVe	Move player to the other player's position. WWW0 - WWW is the number of pixels offset from the player, but default to 1 tile if left at 0. WWW1 - spawn on right side instead of left.	0	0	1	4	4	4	4
 <2PJ	1	e---	2P Jump	Jump to event W if in 2-player mode.	0	0	1	4	4	4	4
 <ACH	1	#---	ACHievement	Unlock achievement W.	0	0	1	4	4	4	4
@@ -136,6 +136,7 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <TAM	3	aaA-	Trade ArMs	Trade weapon W for weapon X and set max ammo to Y. Use 0000 to keep the same amount of ammo.	0	0	1	4	4	4	4
 <TRA	4	mexy	TRAnsfer stage	Travel to map W, run event X, and move the PC to coordinates Y:Z.	1	0	1	4	4	4	4
 <TUR	0	----	TURbo	Instantly display text. Use after a <MSG/2/3; works until another <MSG/2/3 or an <END.	0	0	1	4	4	4	4
+<TXT	1	e---	TeXT	Allows text directly after the command to be replaced with the specified event. Useful for supporting translations. Specified event must end with <POP.	0	0	1	4	4	4	4
 <UNI	1	#---	change my UNIt	Set character movement type. Use 0000 for normal, 0001 for zero-G and 0002 to disallow movement.	0	0	1	4	4	4	4
 <UNJ	2	#e--	UNit Jump	Jump to event X if movement is of type W (0000 for normal, 0001 for zero-G).	0	0	1	4	4	4	4
 <WAI	1	.---	WAIt	Pause script for W ticks.	0	0	1	4	4	4	4
