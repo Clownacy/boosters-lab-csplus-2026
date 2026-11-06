@@ -36,7 +36,7 @@ Format:
 [command name, starts with <]	[number of arguments]	[parameter types, shown above]	[command name]	[command description] [1 if command ends event, 0 otherwise]	[1 if command clears textbox, 0 otherwise]	[1 if args are seperated, 0 otherwise]	[length of each parameter]
 
 NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1!
-[BL_TSC]	109
+[BL_TSC]	111
 <2MV	1	#---	2P MoVe	Move player to the other player's position. WWW0 - WWW is the number of pixels offset from the player, but default to 1 tile if left at 0. WWW1 - spawn on right side instead of left.	0	0	1	4	4	4	4
 <2PJ	1	e---	2P Jump	Jump to event W if in 2-player mode.	0	0	1	4	4	4	4
 <ACH	1	#---	ACHievement	Unlock achievement W.	0	0	1	4	4	4	4
@@ -101,7 +101,8 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <MNP	4	Nxyd	Move NPc	Move entity W to coordinates X:Y with direction Z.	0	0	1	4	4	4	4
 <MOV	2	xy--	MOVe	Move the PC to coordinates W:X.	0	0	1	4	4	4	4
 <MPJ	1	e---	MaPping Jump	Jump to event W if the mapping flag for the current area is set.	0	0	1	4	4	4	4
-<MP+	1	#---	MaPping +	Set map flag W. Mapping flags cannot be unset. Highest usable flag is 127.	0	0	1	4	4	4	4
+<MP+	1	#---	MaPping +	Set map flag W. Highest usable flag is 127.	0	0	1	4	4	4	4
+<MP-	1	#---	MaPping -	Clear map flag W. Highest usable flag is 127.	0	0	1	4	4	4	4
 <MS2	0	----	MeSsage 2	Open an invisible message box at the top of screen.	0	1	1	4	4	4	4
 <MS3	0	----	MeSsage 3	Open a message box at the top of screen.	0	1	1	4	4	4	4
 <MSG	0	----	MeSsaGe	Open a message box at the bottom of the screen.	0	1	1	4	4	4	4
@@ -116,6 +117,7 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <PSH	1	e---	PuSH	Push the next read position onto a stack and jump to event W, so we can return to our current place later with <POP.	0	0	1	4	4	4	4
 <PS2	1	e---	PuSh 2	Push the next read position onto a stack and jump to event W, so we can return to our current place later with <POP. Preserves some text-box state.	0	0	1	4	4	4	4
 <PS+	2	#m--	Permit Stage +	Set teleporter slot W to event X. Selecting slot W while using the teleporter menu will jump to event X.	0	0	1	4	4	4	4
+<PS-	1	#---	Permit Stage -	Clear teleporter slot W.	0	0	1	4	4	4	4
 <QUA	1	.---	QUAke	Shake the screen for W ticks.	0	0	1	4	4	4	4
 <RFW	0	----	Rapid Fire Weapon	Enable rapid firing of weapons. Normally, this only affects the Polar Star.	0	0	1	4	4	4	4
 <RMU	0	----	Restore MUsic	Resume the song last played.	0	0	1	4	4	4	4
