@@ -36,7 +36,7 @@ Format:
 [command name, starts with <]	[number of arguments]	[parameter types, shown above]	[command name]	[command description] [1 if command ends event, 0 otherwise]	[1 if command clears textbox, 0 otherwise]	[1 if args are seperated, 0 otherwise]	[length of each parameter]
 
 NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1!
-[BL_TSC]	105
+[BL_TSC]	107
 <2MV	1	#---	2P MoVe	Move player to the other player's position. WWW0 - WWW is the number of pixels offset from the player, but default to 1 tile if left at 0. WWW1 - spawn on right side instead of left.	0	0	1	4	4	4	4
 <2PJ	1	e---	2P Jump	Jump to event W if in 2-player mode.	0	0	1	4	4	4	4
 <ACH	1	#---	ACHievement	Unlock achievement W.	0	0	1	4	4	4	4
@@ -45,6 +45,7 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <AM-	1	a---	ArMs -	Remove weapon W.	0	0	1	4	4	4	4
 <AMJ	2	ae--	ArMs Jump	Jump to event X if the PC has weapon W.	0	0	1	4	4	4	4
 <ANP	3	N#d-	Animate NPc	Give all entities W scriptstate X and direction Y. Used for animation.	0	0	1	4	4	4	4
+<ARJ	2	#e--	Aspect Ratio Jump	Jump to event X if aspect ratio is W (0403 for 4:3, 1610 for 16:10, 1609 for 16:9).	0	0	1	4	4	4	4
 <BOA	1	#---	BOss Action	Give map-boss (eg Omega) scriptstate W	0	0	1	4	4	4	4
 <BSL	1	N---	BoSs Life	Start boss fight with entity W. Use 0000 to end the boss fight.	0	0	1	4	4	4	4
 <CAT	0	----	Clear Auto turbo	Counter of <SAT: disables the instant displaying of text.	0	0	1	4	4	4	4
@@ -57,6 +58,7 @@ NOTE: If you add a command, make sure to increase the number next to BL_TSC by 1
 <CPS	0	----	Cut Prop. Sound	Stops the propeller sound.	0	0	1	4	4	4	4
 <CRE	0	----	CREdits	Rolls credits.	0	0	1	4	4	4	4
 <CSS	0	----	Cut Stream Sound	Stops the stream sound.	0	0	1	4	4	4	4
+<DIJ	2	#e--	DIfficulty Jump	Jump to event X if any difficulty is W (0 is normal, 1 is easy, 2 is hard).	0	0	1	4	4	4	4
 <DNA	1	n---	Delete Npc All	Remove all entities of type W.	0	0	1	4	4	4	4
 <DNP	1	N---	Delete NPc	Remove all entities W.	0	0	1	4	4	4	4
 <ECJ	2	#e--	Event Check Jump	Jump to event X if any entities W exist.	0	0	1	4	4	4	4
